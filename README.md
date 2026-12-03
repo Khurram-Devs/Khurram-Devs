@@ -165,7 +165,7 @@ ACCP PRIME 2.0 / ADSE — 3-Year Software Engineering Diploma
 <!-- METRICS_END -->
 
 <p align="center">
-  <a href="https://monkeytype.com"><img src="https://img.shields.io/badge/Monkeytype-Gold%20tier%20%C2%B7%2088%20WPM-9A6700?style=flat-square&logo=monkeytype&logoColor=white" alt="Monkeytype: Gold tier, 88 WPM"/></a>
+  <a href="https://monkeytype.com/profile/khurram765"><img src="https://img.shields.io/badge/Monkeytype-Gold%20tier%20%C2%B7%2088%20WPM-9A6700?style=flat-square&logo=monkeytype&logoColor=white" alt="Monkeytype: Gold tier, 88 WPM"/></a>
 </p>
 
 ## Connect
