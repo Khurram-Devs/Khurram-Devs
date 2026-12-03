@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+  <title>Top languages: JavaScript 59.8%, HTML 13.7%, CSS 9.0%, Dart 5.5%, SCSS 4.7%, Other 7.4%</title>
+  <rect x="0.5" y="0.5" width="479" height="249" rx="14" fill="#161b22" stroke="#30363d"/>
+  <text x="20" y="30" font-size="11" font-weight="700" letter-spacing="1.4" fill="#8b949e">LANGUAGES</text>
+  <text x="460" y="30" text-anchor="end" font-size="10" fill="#6e7681">top 5 + other</text>
+  <defs><clipPath id="bar"><rect x="20" y="48" width="440" height="10" rx="5"/></clipPath></defs>
+  <g clip-path="url(#bar)"><rect x="20" y="48" width="262.9566485161726" height="10" fill="#f1e05a"/><rect x="282.9566485161726" y="48" width="60.29334815110584" height="10" fill="#e34c26"/><rect x="343.2499966672784" y="48" width="39.48381530607676" height="10" fill="#663399"/><rect x="382.73381197335516" y="48" width="24.222463277997914" height="10" fill="#00B4AB"/><rect x="406.9562752513531" y="48" width="20.527457674635208" height="10" fill="#c6538c"/><rect x="427.4837329259883" y="48" width="32.51626707401172" height="10" fill="#6e7681"/></g>
+  <circle cx="24" cy="82" r="4" fill="#f1e05a"/>
+  <text x="36" y="86" font-size="11" fill="#e6edf3">JavaScript</text>
+  <text x="225" y="86" text-anchor="end" font-size="11" fill="#8b949e">59.8%</text>
+  <circle cx="249" cy="82" r="4" fill="#e34c26"/>
+  <text x="261" y="86" font-size="11" fill="#e6edf3">HTML</text>
+  <text x="450" y="86" text-anchor="end" font-size="11" fill="#8b949e">13.7%</text>
+  <circle cx="24" cy="114" r="4" fill="#663399"/>
+  <text x="36" y="118" font-size="11" fill="#e6edf3">CSS</text>
+  <text x="225" y="118" text-anchor="end" font-size="11" fill="#8b949e">9.0%</text>
+  <circle cx="249" cy="114" r="4" fill="#00B4AB"/>
+  <text x="261" y="118" font-size="11" fill="#e6edf3">Dart</text>
+  <text x="450" y="118" text-anchor="end" font-size="11" fill="#8b949e">5.5%</text>
+  <circle cx="24" cy="146" r="4" fill="#c6538c"/>
+  <text x="36" y="150" font-size="11" fill="#e6edf3">SCSS</text>
+  <text x="225" y="150" text-anchor="end" font-size="11" fill="#8b949e">4.7%</text>
+  <circle cx="249" cy="146" r="4" fill="#6e7681"/>
+  <text x="261" y="150" font-size="11" fill="#e6edf3">Other</text>
+  <text x="450" y="150" text-anchor="end" font-size="11" fill="#8b949e">7.4%</text>
+  <line x1="20" y1="196" x2="460" y2="196" stroke="#30363d"/>
+  <text x="20" y="222" font-size="10" fill="#6e7681">32 public repositories</text>
+</svg>

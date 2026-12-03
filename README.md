@@ -1,27 +1,22 @@
 <div align="center">
 
-<img src="https://github.com/Khurram-Devs/Khurram-Devs/blob/main/git%20banner.png" alt="Khurram Iqbal banner" width="100%"/>
+<img src="assets/banner.png" alt="Khurram Iqbal — software engineer, full-stack web and mobile developer, AI/ML engineer" width="100%"/>
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com/">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Software+Engineer;Full-Stack+Web+%26+Mobile+Developer;AI%2FML+Engineer;Currently+speedrunning+Monkeytype+%E2%8C%A8" alt="Typing SVG" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Building+web+%26+mobile+products;Going+deeper+into+backend+%26+ML;Speedrunning+Monkeytype+%E2%8C%A8">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1200&color=1F6FEB&center=true&vCenter=true&width=680&lines=Building+web+%26+mobile+products;Going+deeper+into+backend+%26+ML;Speedrunning+Monkeytype+%E2%8C%A8" alt="Building web &amp; mobile products · Going deeper into backend &amp; ML · Speedrunning Monkeytype"/>
+</picture>
 
-### Khurram Iqbal
-
-Full-stack developer working across web and mobile, currently going deeper on backend systems and machine learning. 
-
-[GitHub](https://github.com/Khurram-Devs) · [LinkedIn](https://www.linkedin.com/in/khurramiqbaldev/) · [Portfolio](https://portfolio-khurram.netlify.app/) · [Email](mailto:ikhurram765@gmail.com)
+Full-stack developer working across web and mobile, currently going deeper on backend systems and machine learning.
 
 <p>
-  <a href="#about">About</a> ·
-  <a href="#focus">Focus</a> ·
-  <a href="#projects">Projects</a> ·
-  <a href="#stack">Stack</a> ·
-  <a href="#metrics">Metrics</a> ·
-  <a href="#monkeytype">Monkeytype</a> ·
-  <a href="#connect">Connect</a>
+  <a href="https://github.com/Khurram-Devs"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/khurramiqbaldev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://portfolio-khurram.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:ikhurram765@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="assets/Khurram-Iqbal-CV.pdf"><img src="https://img.shields.io/badge/CV-Download-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Download CV"/></a>
 </p>
 
 </div>
@@ -30,313 +25,189 @@ Full-stack developer working across web and mobile, currently going deeper on ba
 
 ## About
 
-<a id="about"></a>
+I build full-stack products end to end — React and JavaScript on the frontend, Node.js and PHP on the backend, with Flutter and C# for mobile and desktop work.
 
-I build full-stack products - React/JavaScript on the frontend, Node.js and PHP on the backend, with Flutter and C# for mobile and desktop work.
+**Currently:** going deeper into full-stack development, backend architecture, and the fundamentals of machine learning. I also work with generative AI / LLM APIs, RAG, and vector databases.
 
-<br/>
+## Featured Projects
 
-## Focus
-
-<a id="focus"></a>
-
-**Building with:** React, Tailwind CSS, Bootstrap, Node.js, PHP, C#
-
-**Currently learning:** Full-Staack Development in more depth, backend architecture, and the fundamentals of machine learning - these are active learning areas.
-
-<br/>
-
-## Stack
-
-<a id="stack"></a>
-
-Modern technologies I work with across frontend, backend, mobile, databases, AI/ML, and developer tooling.
-
-<table width="100%">
-
-<tr>
-
-<td valign="top" width="33%">
-
-**Frontend**
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="32" height="32" alt="React" title="React"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="Next.js" title="Next.js"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS"/>
-
-</td>
-
-<td valign="top" width="33%">
-
-**Backend & Languages**
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="32" height="32" alt="Node.js" title="Node.js"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="32" height="32" alt="Express.js" title="Express.js"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="32" height="32" alt="PHP" title="PHP"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" width="32" height="32" alt=".NET" title=".NET"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" title="C#"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python"/>
-
-</td>
-
-<td valign="top" width="33%">
-
-**Mobile**
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="32" height="32" alt="Flutter" title="Flutter"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" width="32" height="32" alt="Dart" title="Dart"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="32" height="32" alt="React Native" title="React Native"/>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td valign="top" width="33%">
-
-**Databases**
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="32" height="32" alt="MongoDB" title="MongoDB"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="32" height="32" alt="MySQL" title="MySQL"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain-wordmark.svg" width="32" height="32" alt="Firebase" title="Firebase"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="32" height="32" alt="SQL Server" title="SQL Server"/>
-
-</td>
-
-<td valign="top" width="33%">
-
-**AI / ML**
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" alt="Scikit-learn" title="Scikit-learn"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="32" height="32" alt="TensorFlow" title="TensorFlow"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="32" height="32" alt="PyTorch" title="PyTorch"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="32" height="32" alt="OpenCV" title="OpenCV"/>
-
-</td>
-
-<td valign="top" width="33%">
-
-**DevOps & Tools**
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" width="32" height="32" alt="Git" title="Git"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" height="32" alt="GitHub" title="GitHub"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="32" height="32" alt="Vercel" title="Vercel"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/netlify/netlify-original.svg" width="32" height="32" alt="Netlify" title="Netlify"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="32" height="32" alt="Postman" title="Postman"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" title="Figma"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" title="VS Code"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original-wordmark.svg" width="32" height="32" alt="npm" title="npm"/>
-
-</td>
-
-</tr>
-
-</table>
-
-**Also:** Generative AI / LLM APIs · RAG · Vector Databases
-
-<br/>
-
-## Projects
-
-<a id="projects"></a>
-
+<!-- PROJECTS_START -->
 <table width="100%">
 <tr>
-
 <td width="50%" valign="top">
 
-### ⌚ WatchHub
+<a href="https://github.com/Khurram-Devs/Watch-Hub-FlutterFire"><img src="assets/projects/watchhub.webp" alt="WatchHub app screenshot" width="100%"></a>
 
-**Premium Watch E-Commerce App**
+### [WatchHub](https://github.com/Khurram-Devs/Watch-Hub-FlutterFire)
 
 Cross-platform watch shopping app with authentication, Firebase, product discovery, cart, orders, reviews, and invoices.
 
-
-
 `Flutter` · `Dart` · `Firebase` · `Cloud Firestore` · `Provider` · `GoRouter`
 
-<p>
-<a href="https://github.com/Khurram-Devs/Watch-Hub-FlutterFire">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="WatchHub GitHub"/>
-</a>
-</p>
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Khurram-Devs/Watch-Hub-FlutterFire)
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🚗 DriveAI
+<a href="https://github.com/Khurram-Devs/Self-Driving-ML-JS"><img src="assets/projects/driveai.webp" alt="DriveAI simulation screenshot" width="100%"></a>
 
-**Self-Driving Car Simulation**
+### [DriveAI](https://github.com/Khurram-Devs/Self-Driving-ML-JS)
 
 Browser-based AI car simulator using neural networks and sensor-based autonomous driving.
 
-
-
 `JavaScript` · `Neural Networks` · `Machine Learning` · `Canvas API`
 
-<p>
-<a href="https://github.com/Khurram-Devs/Self-Driving-ML-JS">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="DriveAI GitHub"/>
-</a>
-</p>
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Khurram-Devs/Self-Driving-ML-JS)
 
 </td>
-
 </tr>
-
 <tr>
-
 <td width="50%" valign="top">
 
-### 🎨 Galleria
+<a href="https://github.com/Khurram-Devs/Art-Gallery-ASP.Net"><img src="assets/projects/galleria.webp" alt="Galleria art marketplace screenshot" width="100%"></a>
 
-**Art Gallery & E-Commerce Platform**
+### [Galleria](https://github.com/Khurram-Devs/Art-Gallery-ASP.Net)
 
 ASP.NET art marketplace with product management, shopping, orders, and an admin dashboard.
 
-
-
 `ASP.NET` · `C#` · `SQL Server` · `Entity Framework`
 
-<p>
-<a href="https://github.com/Khurram-Devs/Art-Gallery-ASP.Net">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Galleria GitHub"/>
-</a>
-</p>
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Khurram-Devs/Art-Gallery-ASP.Net)
 
 </td>
-
 <td width="50%" valign="top">
 
-### 📦 Swift Ship
+<a href="https://github.com/Khurram-Devs/SwiftShip-CMS"><img src="assets/projects/swiftship.webp" alt="Swift Ship courier system screenshot" width="100%"></a>
 
-**Courier Management Platform**
+### [Swift Ship](https://github.com/Khurram-Devs/SwiftShip-CMS)
 
 PHP courier system for managing users, packages, agents, tracking, and deliveries.
 
-
-
 `PHP` · `MySQL` · `JavaScript` · `HTML/CSS`
 
-<p>
-<a href="https://github.com/Khurram-Devs/SwiftShip-CMS">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Swift Ship GitHub"/>
-</a>
-</p>
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Khurram-Devs/SwiftShip-CMS)
 
 </td>
-
 </tr>
+</table>
+<!-- PROJECTS_END -->
 
+<p align="center">
+  <a href="https://github.com/Khurram-Devs?tab=repositories"><img src="https://img.shields.io/badge/View_all_projects-181717?style=flat-square&logo=github&logoColor=white" alt="View all projects"/></a>
+</p>
+
+## Stack
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="34" height="34" alt="React" title="React"/>
+  <img src="https://cdn.simpleicons.org/nextdotjs/8b949e" width="34" height="34" alt="Next.js" title="Next.js"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="34" height="34" alt="TypeScript" title="TypeScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="34" height="34" alt="Tailwind CSS" title="Tailwind CSS"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="34" height="34" alt="Node.js" title="Node.js"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="34" height="34" alt="PHP" title="PHP"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="34" height="34" alt="C#" title="C#"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="34" height="34" alt="Python" title="Python"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="34" height="34" alt="Flutter" title="Flutter"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="34" height="34" alt="MongoDB" title="MongoDB"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="34" height="34" alt="MySQL" title="MySQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="34" height="34" alt="Docker" title="Docker"/>
+</p>
+
+**Also:** Express · .NET · SQL Server · Firebase · Git · React Native · TensorFlow · PyTorch · OpenCV · Figma · Postman
+
+## Education & Certifications
+
+<table width="100%">
 <tr>
-
 <td width="50%" valign="top">
 
-### 💼 Jobortunity
+### Aptech Learning Pakistan
 
-**Job Listing Platform**
+ACCP PRIME 2.0 / ADSE — 3-Year Software Engineering Diploma
+`2023 – 2026`
 
-React job platform for discovering, searching, and managing job opportunities.
-
-
-
-`React` · `JavaScript`
-
-<p>
-<a href="https://github.com/Khurram-Devs/Job-Listing-ReactJS">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Jobortunity GitHub"/>
-</a>
-</p>
+[Reference letter](assets/certs/aptech-reference.webp)
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🎬 Watch Track
+### Oracle Cloud Infrastructure
 
-**Movie Watchlist Tracker**
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=41726C70C6D8981604D9AEB42DE1B0C327E2A213A5A36259ABB045B672EC8972"><img src="assets/certs/oracle-ai-vector-search.webp" height="64" alt="Oracle AI Vector Search Certified Professional" title="AI Vector Search Certified Professional"/></a>
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=42184B843A9858F6424EFB3CF3BEB5C3750B06BE50AFD98A35B78E0DCF4AC208"><img src="assets/certs/oracle-data-science.webp" height="64" alt="Oracle Cloud Infrastructure Data Science Professional" title="Data Science Professional"/></a>
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=7F428515CB083773437D507EB65ADD40A72FD88258770A5698A3FB5C46EF7A5B"><img src="assets/certs/oracle-generative-ai.webp" height="64" alt="Oracle Cloud Infrastructure Generative AI Professional" title="Generative AI Professional"/></a>
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=DA060C99D4978332961503709CF684651158E49C869A9778D119883879FCEE7A"><img src="assets/certs/oracle-ai-foundations.webp" height="64" alt="Oracle Cloud Infrastructure AI Foundations Associate" title="AI Foundations Associate"/></a>
 
-Simple movie tracker for discovering titles and managing a personal watchlist.
-
-`JavaScript` · `HTML` · `CSS`
-
-<p>
-<a href="https://github.com/Khurram-Devs/WatchList-Tracker">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Watch Track GitHub"/>
-</a>
-</p>
+[AI Vector Search](https://catalog-education.oracle.com/ords/certview/sharebadge?id=41726C70C6D8981604D9AEB42DE1B0C327E2A213A5A36259ABB045B672EC8972) · [Data Science](https://catalog-education.oracle.com/ords/certview/sharebadge?id=42184B843A9858F6424EFB3CF3BEB5C3750B06BE50AFD98A35B78E0DCF4AC208) · [Generative AI](https://catalog-education.oracle.com/ords/certview/sharebadge?id=7F428515CB083773437D507EB65ADD40A72FD88258770A5698A3FB5C46EF7A5B) · [AI Foundations](https://catalog-education.oracle.com/ords/certview/sharebadge?id=DA060C99D4978332961503709CF684651158E49C869A9778D119883879FCEE7A)
 
 </td>
-
 </tr>
 </table>
 
-<p align="center">
-<a href="https://github.com/Khurram-Devs?tab=repositories">
-<img src="https://img.shields.io/badge/View_All_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all projects"/>
-</a>
-</p>
-
-<br/>
-
-
 ## Metrics
 
-<a id="metrics"></a>
-
+<!-- METRICS_START -->
 <div align="center">
-
-<img width="49%" src="https://raw.githubusercontent.com/Khurram-Devs/Khurram-Devs/main/assets/metrics-overview.svg"/>
-<img width="49%" src="https://raw.githubusercontent.com/Khurram-Devs/Khurram-Devs/main/assets/metrics-languages.svg"/>
-<br/>
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/Khurram-Devs/Khurram-Devs/main/assets/metrics-activity.svg"/>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-overview-dark.svg?v=7bdb5c40">
+  <img src="assets/metrics-overview-light.svg?v=7bdb5c40" alt="GitHub overview: 32 public repositories, 1558 contributions, 1168 commits, 11 followers" width="48%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-languages-dark.svg?v=37154200">
+  <img src="assets/metrics-languages-light.svg?v=37154200" alt="Top languages: JavaScript 59.8%, HTML 13.7%, CSS 9.0%, Dart 5.5%, SCSS 4.7%" width="48%">
+</picture>
+<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-activity-dark.svg?v=eb5a9752">
+  <img src="assets/metrics-activity-light.svg?v=eb5a9752" alt="Contribution activity: 1558 contributions in the last year, current streak 152 days, longest streak 152 days" width="100%">
+</picture>
 </div>
+<!-- METRICS_END -->
 
-<!--
-  Achievements card is deliberately not embedded here.
-  assets/metrics-achievements.svg currently renders "Unexpected error"
-  (verified directly in the generated SVG). Root cause is unconfirmed -
-  probable cause: METRICS_TOKEN may be a fine-grained PAT, which
-  lowlighter/metrics does not support for the GraphQL calls this specific
-  plugin needs (see metrics.yml comment + implementation report).
-  Re-embed once a manual workflow_dispatch run confirms clean output:
-    <img width="100%" src="https://raw.githubusercontent.com/Khurram-Devs/Khurram-Devs/main/assets/metrics-achievements.svg" alt="GitHub achievements"/>
--->
-
-<br/>
-
-## Monkeytype
-
-<a id="monkeytype"></a>
-
-I spend a fair amount of time speedrunning [Monkeytype](https://monkeytype.com).
-
-<!-- MONKEYTYPE_STATS_START -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Khurram-Devs/Khurram-Devs/main/assets/monkeytype-card.svg?v=1796296447860" alt="Gold tier — 60s PB 67.79 WPM, 1-day streak" width="900"/>
-</div>
-<!-- MONKEYTYPE_STATS_END -->
-
-<br/>
+<p align="center">
+  <a href="https://monkeytype.com"><img src="https://img.shields.io/badge/Monkeytype-Gold%20tier%20%C2%B7%2088%20WPM-9A6700?style=flat-square&logo=monkeytype&logoColor=white" alt="Monkeytype: Gold tier, 88 WPM"/></a>
+</p>
 
 ## Connect
 
-<a id="connect"></a>
+I'm open to full-stack, backend, and AI/ML opportunities — happy to talk about a role, a project, or an idea.
 
 <p align="center">
-  <a href="https://github.com/Khurram-Devs"><img src="https://img.shields.io/badge/GitHub-Khurram--Devs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/khurramiqbaldev/"><img src="https://img.shields.io/badge/LinkedIn-Khurram%20Iqbal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:ikhurram765@gmail.com"><img src="https://img.shields.io/badge/Email-ikhurram765%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/khurramiqbaldev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+  <a href="mailto:ikhurram765@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email me"/></a>
+  <a href="https://portfolio-khurram.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=flat-square&logo=netlify&logoColor=white" alt="Visit portfolio"/></a>
+  <a href="assets/Khurram-Iqbal-CV.pdf"><img src="https://img.shields.io/badge/CV-Download-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Download CV"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer&text=Thanks%20for%20visiting&fontAlignY=75&fontSize=18&fontColor=ffffff" width="100%"/>
+
+<!--
+  ── PROJECT CARD TEMPLATE ──────────────────────────────────────────────
+  Copy one <td>…</td> block into a <tr> (two per row). Replace:
+    • image path (assets/projects/&lt;name&gt;.webp) + repo URL
+    • title + repo URL
+    • one-sentence description
+    • tech tags
+    • repo badge URL (add a Demo badge if you have a live link)
+  ───────────────────────────────────────────────────────────────────────
+  <td width="50%" valign="top">
+
+  <a href="https://github.com/Khurram-Devs/repo"><img src="assets/projects/repo.webp" alt="Project screenshot" width="100%"></a>
+
+  ### [Project name](https://github.com/Khurram-Devs/repo)
+
+  One sentence about what it is and what it does.
+
+  `Tech` · `Tech` · `Tech`
+
+  [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Khurram-Devs/repo)
+
+  </td>
+  ───────────────────────────────────────────────────────────────────────
+
+  Maintenance
+  ───────────
+  • Projects: edit between PROJECTS_START / PROJECTS_END; screenshots live in assets/projects/.
+  • Metrics: generated by scripts/updateMetrics.js — don't edit between METRICS_START / METRICS_END.
+  • Banner: assets/banner.png (1600×900, palette PNG).
+-->

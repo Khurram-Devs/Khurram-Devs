@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+  <title>GitHub overview: 32 public repositories, 1558 contributions, 1168 commits, 11 followers</title>
+  <rect x="0.5" y="0.5" width="479" height="249" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="20" y="30" font-size="11" font-weight="700" letter-spacing="1.4" fill="#57606a">GITHUB OVERVIEW</text>
+  <text x="460" y="30" text-anchor="end" font-size="10" fill="#6e7781">@Khurram-Devs</text>
+  <text x="20" y="78" font-size="30" font-weight="800" fill="#1f2328">32</text>
+  <text x="20" y="96" font-size="10" font-weight="600" letter-spacing="1" fill="#57606a">REPOSITORIES</text>
+  <text x="250" y="78" font-size="30" font-weight="800" fill="#1f2328">1,558</text>
+  <text x="250" y="96" font-size="10" font-weight="600" letter-spacing="1" fill="#57606a">CONTRIBUTIONS</text>
+  <text x="20" y="148" font-size="30" font-weight="800" fill="#1f2328">1,168</text>
+  <text x="20" y="166" font-size="10" font-weight="600" letter-spacing="1" fill="#57606a">COMMITS</text>
+  <text x="250" y="148" font-size="30" font-weight="800" fill="#1f2328">11</text>
+  <text x="250" y="166" font-size="10" font-weight="600" letter-spacing="1" fill="#57606a">FOLLOWERS</text>
+  <line x1="20" y1="196" x2="460" y2="196" stroke="#d0d7de"/>
+  <text x="20" y="222" font-size="10" fill="#6e7781">9 stars · member since 2023</text>
+</svg>

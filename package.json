@@ -1,6 +1,9 @@
 {
-  "name": "monkeytype-readme",
+  "name": "khurram-profile",
   "version": "1.0.0",
+  "private": true,
   "type": "module",
-  "dependencies": {}
+  "scripts": {
+    "metrics": "node scripts/updateMetrics.js"
+  }
 }
